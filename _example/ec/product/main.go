@@ -14,7 +14,7 @@ import (
 	"github.com/vektah/gqlparser/v2/ast"
 )
 
-const defaultPort = "8000"
+var defaultPort = os.Getenv("PORT")
 
 func main() {
 	port := os.Getenv("PORT")
